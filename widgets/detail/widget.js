@@ -93,6 +93,7 @@ class Detail extends Widget {
         busy={this.props.loading}
       >
         <WorkitemConnected
+          key={workitemId}
           kind={kind ? kind : 'detail'}
           id={workitemId}
           entityId={entityId}
